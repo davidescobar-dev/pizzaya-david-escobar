@@ -29,3 +29,11 @@ Prioridades provisionales (MoSCoW): M = imprescindible; S = importante; C = dese
 
 ## 3. Requisitos no funcionales
 
+| ID | Tipo | Requisito medible | ¿Cómo lo compruebo? |
+|---|---|---|---|
+| RNF-01 | Usabilidad | Un cliente con sesión iniciada puede confirmar un pedido de una pizza en un máximo de 5 pasos desde la carta. | Realizar un pedido de prueba y contar las acciones necesarias. |
+| RNF-02 | Responsive | La carta y el carrito se pueden utilizar a 360 px de ancho sin desplazamiento horizontal ni botones cortados. | Simular una pantalla de 360 px en DevTools y recorrer las dos pantallas. |
+| RNF-03 | Rendimiento | La carta muestra su contenido principal (LCP) en un máximo de 3 segundos en cada una de tres pruebas de Lighthouse en modo móvil con caché fría. | Ejecutar tres pruebas con la misma configuración móvil y anotar el LCP de cada una. |
+| RNF-04 | Seguridad | Un cliente no puede consultar pedidos de otros clientes ni acceder a la administración; los intentos reciben una denegación de acceso. | Probar con dos cuentas de cliente, acceder a un pedido ajeno y a una ruta de administración y comprobar la denegación. |
+| RNF-05 | Compatibilidad | Consultar la carta, añadir una pizza al carrito y confirmar un pedido funciona en Chrome, Firefox y Edge. | Ejecutar los tres recorridos en los tres navegadores y registrar si se completan sin errores. |
+| RNF-06 | Accesibilidad | Todas las imágenes informativas de la carta tienen texto alternativo descriptivo, y los controles del carrito son accesibles con el teclado. | Revisar los atributos alt y recorrer los controles con Tab, Enter y Espacio. |
